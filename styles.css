@@ -66,6 +66,8 @@ h1, h2, h3 { font-weight: 800; line-height: 1.55; }
 .privacy-content article + article { margin-top: 24px; }
 .privacy-content h3 { font-size: 16px; margin-bottom: 8px; }
 .privacy-content p + p { margin-top: 10px; }
+.privacy-content ul { margin: 10px 0 0; padding-left: 1.4em; list-style: disc; }
+.privacy-content ul + p { margin-top: 10px; }
 .privacy-content a { color: #a33452; text-decoration: underline; text-underline-offset: 3px; }
 .privacy-content a:hover { color: #76253b; }
 .site-footer { max-width: 1160px; padding: 20px; margin: auto; display: flex; align-items: center; gap: 25px; flex-wrap: wrap; border-top: 1px solid var(--line); }
