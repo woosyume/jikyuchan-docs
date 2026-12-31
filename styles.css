@@ -29,7 +29,8 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+html { scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+html.is-loaded { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.9 var(--body); -webkit-font-smoothing: antialiased; overflow-x: clip; }
 button { font: inherit; cursor: pointer; }
 button, a, summary, label { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
@@ -520,6 +521,6 @@ p { text-wrap: pretty; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html.is-loaded { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }

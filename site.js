@@ -1,5 +1,17 @@
 "use strict";
 
+// Arriving at a link such as #privacy goes there at once; only later jumps are smooth.
+addEventListener("load", () => setTimeout(() => document.documentElement.classList.add("is-loaded")));
+
+// Pages set scroll restoration by hand, so going back from a jump within the page is handled here.
+document.addEventListener("click", (event) => {
+  if (event.target.closest('a[href^="#"]')) history.replaceState({ y: scrollY }, "");
+}, true);
+addEventListener("popstate", ({ state }) => {
+  if (state && "y" in state) scrollTo({ top: state.y });
+  else if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+});
+
 // Progressive enhancement: section copy and discoveries remain readable without JS.
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#navigation");

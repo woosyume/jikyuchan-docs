@@ -19,6 +19,16 @@
   <meta name="twitter:title" content="じきゅうちゃん｜サポート・お問い合わせ">
   <meta name="twitter:description" content="使い方のご質問や不具合のご報告を、メールで受け付けています。">
   <meta name="twitter:image" content="https://jikyuchan.com/assets/images/v3-og.png">
+  <script>
+    // A reload starts at the top. The back button and links to a section still go to their place.
+    history.scrollRestoration = "manual";
+    addEventListener("pagehide", () => sessionStorage.setItem("y" + location.pathname, scrollY));
+    const arrival = performance.getEntriesByType("navigation")[0]?.type;
+    if (arrival === "reload" && location.hash) history.replaceState(null, "", location.pathname + location.search);
+    if (arrival === "back_forward") addEventListener("DOMContentLoaded", () => {
+      scrollTo({ top: Number(sessionStorage.getItem("y" + location.pathname)), behavior: "instant" });
+    });
+  </script>
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/v3-favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/v3-apple-touch-icon.png">
   <link rel="stylesheet" href="../styles.css">
