@@ -8,7 +8,7 @@ import sys
 
 root = Path(__file__).resolve().parents[1]
 REQUIRED = {"id", "kind", "title", "body", "start", "end"}
-OPTIONAL = {"minVersion", "maxVersion", "button", "link"}
+OPTIONAL = {"homeEnd", "minVersion", "maxVersion", "button", "link"}
 TIME = r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\+\d\d:\d\d|Z)"
 problems = []
 
@@ -38,8 +38,13 @@ for name in ("notices.json", "notices-test.json"):
             wrong("start and end must look like 2027-01-05T10:00:00+09:00")
         else:
             start, end = (datetime.fromisoformat(notice[key].replace("Z", "+00:00")) for key in ("start", "end"))
-            if end <= start: wrong("end is not after start")
-            if end - start > timedelta(days=60): wrong("longer than 60 days")
+            home = end
+            if "homeEnd" in notice:
+                if re.fullmatch(TIME, notice["homeEnd"]): home = datetime.fromisoformat(notice["homeEnd"].replace("Z", "+00:00"))
+                else: wrong("homeEnd must look like 2027-01-05T10:00:00+09:00")
+            if not start < home <= end: wrong("the order must be start, homeEnd, end")
+            if home - start > timedelta(days=60): wrong("longer than 60 days on Home")
+            if end - start > timedelta(days=400): wrong("longer than 400 days")
         for key in ("minVersion", "maxVersion"):
             if key in notice and not re.fullmatch(r"\d+(\.\d+){1,2}", notice[key]): wrong(f"{key} must look like 3.0.1")
         if ("button" in notice) != ("link" in notice): wrong("button and link only work together")
