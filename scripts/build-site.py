@@ -16,7 +16,7 @@ if destination.exists():
 destination.mkdir()
 public_files = {"index.html", "styles.css", "site.js", ".nojekyll", "robots.txt", "sitemap.xml", "app-ads.txt", "support/index.html", "notices.json", "notices-test.json"}
 for source in ("index.html", "support/index.html", "styles.css", "site.js"):
-    public_files.update(re.findall(r"assets/images/[\w-]+\.(?:webp|png|svg)", (root / source).read_text()))
+    public_files.update(re.findall(r"assets/(?:images/[\w-]+\.(?:webp|png|svg)|fonts/[\w-]+\.woff2)", (root / source).read_text()))
 if (root / "CNAME").is_file():
     public_files.add("CNAME")
 for relative in sorted(public_files):

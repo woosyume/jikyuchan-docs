@@ -1,0 +1,873 @@
+[
+ {
+  "asset": "v3-jikyu-curious.webp",
+  "source": "Jikyuchan/Assets.xcassets/jikyu_curious.imageset/jikyu_curious.png",
+  "source_sha256": "9c505593ad119131f18a36c38ccb972915888788081c4215fb50f74c1afabcea",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-jikyu-happy.webp",
+  "source": "Jikyuchan/Assets.xcassets/jikyu_happy.imageset/jikyu_happy.png",
+  "source_sha256": "e77e3fc7123e711637b799df74145033b8a9ede462e1d392feca4fbe74f845f9",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-jikyu-cheering.webp",
+  "source": "Jikyuchan/Assets.xcassets/jikyu_cheering.imageset/jikyu_cheering.png",
+  "source_sha256": "7b0e85cb81320d85f57827758bfd46f522871fe171c8b97eab8b3bbea380e8bc",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-jikyu-proud.webp",
+  "source": "Jikyuchan/Assets.xcassets/jikyu_proud.imageset/jikyu_proud.png",
+  "source_sha256": "ae109c72e070f35f622baae6ac4f79a553c171d6f92e9c5ff4579bfb2cfdf13d",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-jikyu-normal.webp",
+  "source": "Jikyuchan/Assets.xcassets/jikyu_normal.imageset/jikyu_normal.png",
+  "source_sha256": "4abe729f45dd539224a5cf1570cf2d5baeefb4636163ebc58b2ee5f4c447eb92",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-okane-thinking.webp",
+  "source": "Jikyuchan/Assets.xcassets/okane_thinking.imageset/okane_thinking.png",
+  "source_sha256": "ccdfab109329948704cc87e6cdc848f2689cac6a7974826700b3832de86bb79d",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-okane-happy.webp",
+  "source": "Jikyuchan/Assets.xcassets/okane_happy.imageset/okane_happy.png",
+  "source_sha256": "cee34e78f8acf77a3cd12cb75b90a5b3f0af5171fae81d578be1d661df2012c8",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-okane-cheering.webp",
+  "source": "Jikyuchan/Assets.xcassets/okane_cheering.imageset/okane_cheering.png",
+  "source_sha256": "db48c955a6b61541898d566a79e30828d3e540e49cc62f481c7bbb2856d35049",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-okane-normal.webp",
+  "source": "Jikyuchan/Assets.xcassets/okane_normal.imageset/okane_normal.png",
+  "source_sha256": "f1bcfa7ebae8b53d4861f5eb1cb6a13cdb9ff2e5c0a78b2d9f23115ebaa835c7",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-okane-gentle-surprise.webp",
+  "source": "Jikyuchan/Assets.xcassets/okane_gentle_surprise.imageset/okane_gentle_surprise.png",
+  "source_sha256": "bfe0b62d89cefb9164ad767b00b599b6ce9c3ad874bd8181f4c6bb5f2ee7b6dd",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-tamepyon-happy.webp",
+  "source": "Jikyuchan/Assets.xcassets/usajimaru_happy.imageset/usajimaru_happy.png",
+  "source_sha256": "ced65263119d3cd30f830f71508918da8b0981e2517acfe74ae02682a63e1ab9",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-tamepyon-curious.webp",
+  "source": "Jikyuchan/Assets.xcassets/usajimaru_curious.imageset/usajimaru_curious.png",
+  "source_sha256": "0f4188faad7d40abfd1a346cc4708eb45e78dd2daaf0d3422489e4941b11de44",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-tamepyon-cheering.webp",
+  "source": "Jikyuchan/Assets.xcassets/usajimaru_cheering.imageset/usajimaru_cheering.png",
+  "source_sha256": "ebaa6e7586ddf0b8ff3bc45148d96cc0c8198a0c13099bc7e9fc4ac98fbbadff",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-tamepyon-proud.webp",
+  "source": "Jikyuchan/Assets.xcassets/usajimaru_proud.imageset/usajimaru_proud.png",
+  "source_sha256": "c2523ac5760a395b0c3da1ebba29b923c0f33e7ffb45f44c1685fb996bb7ebbe",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   560,
+   560
+  ]
+ },
+ {
+  "asset": "v3-wear-sheep-jikyuchan.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_sheep2027_jikyuchan_cheering.imageset/wear_sheep2027_jikyuchan_cheering.png",
+  "source_sha256": "e5ba1ada3f6705dc9385ec1d697703df45c51381865cda8d9cf21188bcafe5f5",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-sheep-okaneko.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_sheep2027_okaneko_cheering.imageset/wear_sheep2027_okaneko_cheering.png",
+  "source_sha256": "073af8af03d5bf20ba2ce2b2bdd09a239edb9b11a6987f45e4fd13f57be87e5b",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-sheep-tamepyon.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_sheep2027_usajimaru_cheering.imageset/wear_sheep2027_usajimaru_cheering.png",
+  "source_sha256": "3fa90b8ff9ebbee1f2ad80a88a862c351f81f23fa7b58bc230bbd168c99f6ada",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-penguin-jikyuchan.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_penguinSuit_jikyuchan_cheering.imageset/wear_penguinSuit_jikyuchan_cheering.png",
+  "source_sha256": "fabfef9214dd8fd135974c519acb89ceb3130a38a0891b1b1d4d198d12f225ac",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-penguin-okaneko.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_penguinSuit_okaneko_cheering.imageset/wear_penguinSuit_okaneko_cheering.png",
+  "source_sha256": "f964987611403ff296da81dd2bc61662bfe2a239d1b770bf1f244fce92c38c92",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-penguin-tamepyon.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_penguinSuit_usajimaru_cheering.imageset/wear_penguinSuit_usajimaru_cheering.png",
+  "source_sha256": "0287ec8b679b4f5d3673e732ad25404d373202f2a003c9397eb2a568dfed2221",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-hanten-jikyuchan.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_hanten_jikyuchan_cheering.imageset/wear_hanten_jikyuchan_cheering.png",
+  "source_sha256": "4e8acf3beda92013fb7ac5b402f2d6cc3fc65c3a74f26081a6cc4cdc8cdd6ef4",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-hanten-okaneko.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_hanten_okaneko_cheering.imageset/wear_hanten_okaneko_cheering.png",
+  "source_sha256": "98a2f624ecc99c7cbdf1c5ea95d9120791da0fbeca20f827e305f748f416b1a1",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-hanten-tamepyon.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_hanten_usajimaru_cheering.imageset/wear_hanten_usajimaru_cheering.png",
+  "source_sha256": "eb089294bdca5d93890439418b6193c8d2b43938b832c003ea6f1f7aafdbf72c",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-duffle-jikyuchan.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_duffleCoat_jikyuchan_cheering.imageset/wear_duffleCoat_jikyuchan_cheering.png",
+  "source_sha256": "82be2d01e1193e04c2ef65a45f0feda1d17921c89cd529d0d7c6731aa8ae5721",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-duffle-okaneko.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_duffleCoat_okaneko_cheering.imageset/wear_duffleCoat_okaneko_cheering.png",
+  "source_sha256": "9a0a4becda61f24eed89df0a4187f24156559774be96570e169140e1cf4be9c1",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-duffle-tamepyon.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_duffleCoat_usajimaru_cheering.imageset/wear_duffleCoat_usajimaru_cheering.png",
+  "source_sha256": "953895191a3a2813b8bc976fd8535baac20e4bb336e3d477b9cd24ceaf1f5e04",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-nordic-jikyuchan.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_nordicSweater_jikyuchan_cheering.imageset/wear_nordicSweater_jikyuchan_cheering.png",
+  "source_sha256": "a3b0bcb64ab278e52221b4ec253c5ea7765e9d50ea94cb4ce990b700c225bdda",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-nordic-okaneko.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_nordicSweater_okaneko_cheering.imageset/wear_nordicSweater_okaneko_cheering.png",
+  "source_sha256": "4d108c39cc8b9f3c1384b8209dd0cad154e518b010dfd3d7749495f19e4c1468",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-wear-nordic-tamepyon.webp",
+  "source": "Jikyuchan/Assets.xcassets/WinterClothes/wear_nordicSweater_usajimaru_cheering.imageset/wear_nordicSweater_usajimaru_cheering.png",
+  "source_sha256": "05f9b3ea00b139f515021f19517c1e9196a93e4b8b767188d3a05aa9ea14c5b6",
+  "original_dimensions": [
+   1120,
+   1120
+  ],
+  "crop": null,
+  "dimensions": [
+   700,
+   700
+  ]
+ },
+ {
+  "asset": "v3-flower-01.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_suisen_sake.imageset/care_flower_suisen_sake.png",
+  "source_sha256": "a5fce91f355904c5ad989d95ae5af40228f8221a1917f0703af230fc70a6eaa5",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-02.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_ume_sake.imageset/care_flower_ume_sake.png",
+  "source_sha256": "35b3f188404099ffdf597e780390d41b4637ed2f05add6aa6a6f8b8e5ac6a474",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-03.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_tulip_sake.imageset/care_flower_tulip_sake.png",
+  "source_sha256": "7aefbc944087cc3b93f72896ebdfeaaf05a008991b0783d0d498e730061be99a",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-04.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_sakura_sake.imageset/care_flower_sakura_sake.png",
+  "source_sha256": "bc2ec4eab810e0f4b024e5eb66b28d3271079273bf5b76e3a149490b2b1d4727",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-05.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_carnation_sake.imageset/care_flower_carnation_sake.png",
+  "source_sha256": "c0e7382f48d7a6028b26392e1b7412a6abbc50114ec997e4fc0fa76b77eedc8b",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-06.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_ajisai_sake.imageset/care_flower_ajisai_sake.png",
+  "source_sha256": "f139a5c8fd336c2d2adb3da1a2152912b6bfa63411c9a76b5752a634dab8a28d",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-07.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_asagao_sake.imageset/care_flower_asagao_sake.png",
+  "source_sha256": "e8263e68ce7d639bbfe9f5ec286aa63d8e957b70b25be5254c7538ec02eede6a",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-08.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_himawari_sake.imageset/care_flower_himawari_sake.png",
+  "source_sha256": "305a4bc6f676c7289300326d9124b59aa99eeeab537485cc524789373bd21729",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-09.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_kikyo_sake.imageset/care_flower_kikyo_sake.png",
+  "source_sha256": "70ff17219283977c5ffa551e3de27c063aa1c93a333653f1a4aeb37cc95ab090",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-10.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_cosmos_sake.imageset/care_flower_cosmos_sake.png",
+  "source_sha256": "6b7d546f91bd90163b893d77c6f51a9f0c2ba867b0b4b192bb5f90afb1a96d5b",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-11.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_sazanka_sake.imageset/care_flower_sazanka_sake.png",
+  "source_sha256": "8cb76c173269527e02e4245f27d0952e325e9fd6c7dd126485f9b35886dc3b12",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-flower-12.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_flower_poinsettia_sake.imageset/care_flower_poinsettia_sake.png",
+  "source_sha256": "29f23663b38e9e61ce0020d27c8372784623869dd3aec653686ae11a8c810104",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   144,
+   144
+  ]
+ },
+ {
+  "asset": "v3-onigiri.webp",
+  "source": "Jikyuchan/Assets.xcassets/Care/care_onigiri_sake.imageset/care_onigiri_sake.png",
+  "source_sha256": "fd7c66df754958531d2c39fb80df2505d166d6055a6f1cb984f93e4cc4d94dcc",
+  "original_dimensions": [
+   440,
+   440
+  ],
+  "crop": null,
+  "dimensions": [
+   200,
+   200
+  ]
+ },
+ {
+  "asset": "v3-gamanmaru.webp",
+  "source": "Jikyuchan/Assets.xcassets/gamanmaru_token.imageset/gamanmaru_token.png",
+  "source_sha256": "ffd4ead7f818b71b6190fb160a42a6a7c54e77202b856e4eb9718f386096ac27",
+  "original_dimensions": [
+   1254,
+   1254
+  ],
+  "crop": null,
+  "dimensions": [
+   200,
+   200
+  ]
+ },
+ {
+  "asset": "v3-product-coffee.webp",
+  "source": "marketing/app-store/products/coffee.png",
+  "source_sha256": "b71435610a0bb40f9be77dc1db68612daefe35097575609e45d807be17e792f7",
+  "original_dimensions": [
+   800,
+   800
+  ],
+  "crop": null,
+  "dimensions": [
+   320,
+   320
+  ]
+ },
+ {
+  "asset": "v3-product-headphones.webp",
+  "source": "marketing/app-store/products/headphones.png",
+  "source_sha256": "27fa7d7c0e6a841842c89d3717cf9c5370aa56c8f0de450c61623c065261d795",
+  "original_dimensions": [
+   800,
+   800
+  ],
+  "crop": null,
+  "dimensions": [
+   320,
+   320
+  ]
+ },
+ {
+  "asset": "v3-product-sneaker.webp",
+  "source": "marketing/app-store/products/sneaker.png",
+  "source_sha256": "1637ed108e75dac66d83693d18c41622ea058dafcd4a4f61598282be3288aa07",
+  "original_dimensions": [
+   800,
+   800
+  ],
+  "crop": null,
+  "dimensions": [
+   320,
+   320
+  ]
+ },
+ {
+  "asset": "v3-product-bag.webp",
+  "source": "marketing/app-store/products/bag.png",
+  "source_sha256": "3ba905027dfa4830541a9bb91a11999de7264dfe3dde54c9d50cbd1ecda1526f",
+  "original_dimensions": [
+   800,
+   800
+  ],
+  "crop": null,
+  "dimensions": [
+   320,
+   320
+  ]
+ },
+ {
+  "asset": "v3-room.webp",
+  "source": "Jikyuchan/Assets.xcassets/onboarding_hero_room.imageset/onboarding_hero_room.png",
+  "source_sha256": "b3cccd5db2c6199954e32412260fa9329c0700866b27a4f78ec77b70187a7643",
+  "original_dimensions": [
+   1672,
+   941
+  ],
+  "crop": null,
+  "dimensions": [
+   1672,
+   941
+  ]
+ },
+ {
+  "asset": "v3-screen-entrust.webp",
+  "source": "marketing/app-store/raw/3.0/entrust.png",
+  "source_sha256": "0b6508efe81d78f2ea9a8efc7fa405b3d8cf83c484fe7b1440a238ce45a05fef",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": null,
+  "dimensions": [
+   760,
+   1651
+  ]
+ },
+ {
+  "asset": "v3-screen-consultation.webp",
+  "source": "marketing/app-store/raw/3.0/consultation.png",
+  "source_sha256": "c8a311040b7febca6a41fab48fe82923bd89264f41426d72cff1154fca6de5b4",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": [
+   0,
+   0,
+   1320,
+   2130
+  ],
+  "dimensions": [
+   760,
+   1226
+  ]
+ },
+ {
+  "asset": "v3-screen-price.webp",
+  "source": "marketing/app-store/raw/3.0/price.png",
+  "source_sha256": "e861d6a9038a03cbbfc241ba3e522a78305cb77eeed4a4c9006abac726f15364",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": [
+   54,
+   1106,
+   1266,
+   1980
+  ],
+  "dimensions": [
+   1100,
+   793
+  ]
+ },
+ {
+  "asset": "v3-screen-timing.webp",
+  "source": "marketing/app-store/raw/3.0/timing.png",
+  "source_sha256": "fc3e44ec01b31a9b39602e005603cde941facec7bc0b1302b7d1a9b55c34a61a",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": [
+   58,
+   1595,
+   1262,
+   2332
+  ],
+  "dimensions": [
+   1100,
+   673
+  ]
+ },
+ {
+  "asset": "v3-screen-discover.webp",
+  "source": "marketing/app-store/raw/3.0/discover.png",
+  "source_sha256": "5b50e5d52b60e21d2ebe19f209aa79917e3a14c2651e9619726fe3cd3737cd6e",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": [
+   58,
+   1447,
+   1262,
+   1967
+  ],
+  "dimensions": [
+   1100,
+   475
+  ]
+ },
+ {
+  "asset": "v3-screen-records.webp",
+  "source": "marketing/app-store/raw/3.0/discover.png",
+  "source_sha256": "5b50e5d52b60e21d2ebe19f209aa79917e3a14c2651e9619726fe3cd3737cd6e",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": [
+   58,
+   2020,
+   1262,
+   2702
+  ],
+  "dimensions": [
+   1100,
+   623
+  ]
+ },
+ {
+  "asset": "v3-screen-points.webp",
+  "source": "marketing/app-store/raw/3.0/points.png",
+  "source_sha256": "0227e84df3a9dc2817b69f4cf6883ff90845fe838b487faaef52f89884ff28b2",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": [
+   60,
+   706,
+   1260,
+   1254
+  ],
+  "dimensions": [
+   1100,
+   502
+  ]
+ },
+ {
+  "asset": "v3-screen-elsewhere.webp",
+  "source": "marketing/app-store/raw/3.0/elsewhere.png",
+  "source_sha256": "d7ddcd60c14fb4a30166313713ac7493c04db76904411d3cb1a71ec78cc84334",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": [
+   60,
+   1908,
+   1260,
+   2488
+  ],
+  "dimensions": [
+   1100,
+   532
+  ]
+ },
+ {
+  "asset": "v3-screen-widget.webp",
+  "source": "marketing/app-store/raw/3.0/widget.png",
+  "source_sha256": "da3048fe2b2901bf89f60e4ef439b4913421e323a3f681e212ffd361a034ed7e",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": [
+   134,
+   322,
+   1186,
+   745
+  ],
+  "dimensions": [
+   1052,
+   423
+  ]
+ },
+ {
+  "asset": "v3-screen-chat.webp",
+  "source": "marketing/app-store/raw/3.0/chat.png",
+  "source_sha256": "7447833adb80e90fb0d382fe7bf416b17e4ee69ce524f95b610b3558fb3b45e8",
+  "original_dimensions": [
+   1320,
+   2868
+  ],
+  "crop": [
+   50,
+   640,
+   1290,
+   1600
+  ],
+  "dimensions": [
+   1100,
+   852
+  ]
+ },
+ {
+  "asset": "v3-app-icon.webp",
+  "source": "Jikyuchan/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+  "source_sha256": "eb53b436f9c72c265698da9947ace701871c3de8131df32b4674a7fd9c1652de",
+  "original_dimensions": [
+   1024,
+   1024
+  ],
+  "crop": null,
+  "dimensions": [
+   160,
+   160
+  ]
+ }
+]

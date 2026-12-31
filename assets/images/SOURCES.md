@@ -1,5 +1,13 @@
 # Supplied artwork provenance
 
+## 3.0 artwork — current page (2026-12-31)
+
+All `v3-*` files come from the app repository through `scripts/prepare-release-3-assets.py`: characters, clothes, flowers, room and icon from `Jikyuchan/Assets.xcassets`, products and screens from `marketing/app-store`. They are cropped, scaled and encoded as WebP only; nothing is redrawn, generated or relettered. Screens are real captures of 3.0 with sample records and invented shops. Sources, crops and hashes: [asset manifest](../../docs/release-3/asset-sources.json). `v3-og.png` is a capture of [og.html](../../docs/release-3/og.html), made from the same files.
+
+`assets/fonts/keinan-maru-pop.woff2` is a subset of KeinannMaruPOPjp (Copyright (c) 2026 Yattyann; portions derived from Genei Pople, KNBobohei and Keinan Pop JP), licensed under the [SIL Open Font License 1.1](https://openfontlicense.org/).
+
+The LINE sticker files below are still in use and unchanged. Everything else below belongs to earlier pages and is no longer served.
+
 ## Official LINE stickers (2026-10-15)
 
 `line-sticker-{morning,okaneko,tamepyon,friends}.webp` and their `-animated.webp` variants come directly from the static PNG / animated APNG URLs exposed by [LINE STORE product 37139155](https://line.me/S/sticker/37139155). Selected sticker IDs: `911235737`, `911235753`, `911235754`, `911235760`. They match the four attached designs. No image generation, redraw, cropping, resizing, wording change, or expression change. Static versions are official static previews, explicitly identified as such in the UI. Animated versions preserve all displayed RGBA frame content, timings, dimensions (370×300) and original finite playback. Lossless WebP conversion only; original remote files remain untouched. Detailed source URLs, original hashes, sizes and frame durations: [asset manifest](../../docs/line-stickers/assets.json).
