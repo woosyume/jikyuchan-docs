@@ -8,7 +8,7 @@ import sys
 
 root = Path(__file__).resolve().parents[1]
 REQUIRED = {"id", "kind", "title", "body", "start", "end"}
-OPTIONAL = {"homeEnd", "minVersion", "maxVersion", "button", "link"}
+OPTIONAL = {"homeEnd", "minVersion", "maxVersion", "button", "link", "open"}
 TIME = r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\+\d\d:\d\d|Z)"
 problems = []
 
@@ -47,7 +47,8 @@ for name in ("notices.json", "notices-test.json"):
             if end - start > timedelta(days=400): wrong("longer than 400 days")
         for key in ("minVersion", "maxVersion"):
             if key in notice and not re.fullmatch(r"\d+(\.\d+){1,2}", notice[key]): wrong(f"{key} must look like 3.0.1")
-        if ("button" in notice) != ("link" in notice): wrong("button and link only work together")
+        if ("button" in notice) != (("link" in notice) != ("open" in notice)): wrong("a button needs either link or open, and these need a button")
+        if notice.get("open", "plus") != "plus": wrong("open can only be plus")
         if "link" in notice:
             link = urlsplit(notice["link"])
             if link.scheme != "https" or link.netloc not in ("jikyuchan.com", "apps.apple.com"):
